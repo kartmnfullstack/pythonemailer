@@ -1,4 +1,4 @@
-                                                            Python Bulk Emailer Automation via CLI
+                                      Python Bulk Emailer Automation via CLI
 
 An interactive CLI tool built in Python to load CSV files and automate bulk email sending. Built as a portfolio project to demonstrate modular architecture, local persistence, testing, and containerisation.
 
