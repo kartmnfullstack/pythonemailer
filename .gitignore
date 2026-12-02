@@ -1,0 +1,5 @@
+credentials.json
+__pycache__
+.pytest_cache
+c.csv
+list.db
